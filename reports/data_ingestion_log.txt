@@ -1,6 +1,48 @@
 DATA INGESTION LOG
 ================================================================================
 
+Dataset: all_funds_nav_history
+  - Shape: (19798, 4)
+  - Columns: ['date', 'scheme_code', 'fund_name', 'nav']
+  - Missing Values: {'date': 0, 'scheme_code': 0, 'fund_name': 0, 'nav': 0}
+  - Data Types: {'date': <StringDtype(storage='python', na_value=nan)>, 'scheme_code': dtype('int64'), 'fund_name': <StringDtype(storage='python', na_value=nan)>, 'nav': dtype('float64')}
+
+Dataset: axis_bluechip_nav
+  - Shape: (3565, 4)
+  - Columns: ['date', 'scheme_code', 'fund_name', 'nav']
+  - Missing Values: {'date': 0, 'scheme_code': 0, 'fund_name': 0, 'nav': 0}
+  - Data Types: {'date': <StringDtype(storage='python', na_value=nan)>, 'scheme_code': dtype('int64'), 'fund_name': <StringDtype(storage='python', na_value=nan)>, 'nav': dtype('float64')}
+
+Dataset: hdfc_top_100_direct_nav
+  - Shape: (3091, 4)
+  - Columns: ['date', 'scheme_code', 'fund_name', 'nav']
+  - Missing Values: {'date': 0, 'scheme_code': 0, 'fund_name': 0, 'nav': 0}
+  - Data Types: {'date': <StringDtype(storage='python', na_value=nan)>, 'scheme_code': dtype('int64'), 'fund_name': <StringDtype(storage='python', na_value=nan)>, 'nav': dtype('float64')}
+
+Dataset: icici_bluechip_nav
+  - Shape: (3307, 4)
+  - Columns: ['date', 'scheme_code', 'fund_name', 'nav']
+  - Missing Values: {'date': 0, 'scheme_code': 0, 'fund_name': 0, 'nav': 0}
+  - Data Types: {'date': <StringDtype(storage='python', na_value=nan)>, 'scheme_code': dtype('int64'), 'fund_name': <StringDtype(storage='python', na_value=nan)>, 'nav': dtype('float64')}
+
+Dataset: kotak_bluechip_nav
+  - Shape: (3301, 4)
+  - Columns: ['date', 'scheme_code', 'fund_name', 'nav']
+  - Missing Values: {'date': 0, 'scheme_code': 0, 'fund_name': 0, 'nav': 0}
+  - Data Types: {'date': <StringDtype(storage='python', na_value=nan)>, 'scheme_code': dtype('int64'), 'fund_name': <StringDtype(storage='python', na_value=nan)>, 'nav': dtype('float64')}
+
+Dataset: nippon_large_cap_nav
+  - Shape: (3298, 4)
+  - Columns: ['date', 'scheme_code', 'fund_name', 'nav']
+  - Missing Values: {'date': 0, 'scheme_code': 0, 'fund_name': 0, 'nav': 0}
+  - Data Types: {'date': <StringDtype(storage='python', na_value=nan)>, 'scheme_code': dtype('int64'), 'fund_name': <StringDtype(storage='python', na_value=nan)>, 'nav': dtype('float64')}
+
+Dataset: sbi_bluechip_nav
+  - Shape: (3236, 4)
+  - Columns: ['date', 'scheme_code', 'fund_name', 'nav']
+  - Missing Values: {'date': 0, 'scheme_code': 0, 'fund_name': 0, 'nav': 0}
+  - Data Types: {'date': <StringDtype(storage='python', na_value=nan)>, 'scheme_code': dtype('int64'), 'fund_name': <StringDtype(storage='python', na_value=nan)>, 'nav': dtype('float64')}
+
 Dataset: sbi_small_cap_nav
   - Shape: (250, 4)
   - Columns: ['date', 'scheme_code', 'fund_name', 'nav']
