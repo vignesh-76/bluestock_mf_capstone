@@ -1,0 +1,9 @@
+*.db
+__pycache__/
+.ipynb_checkpoints/
+venv/
+*.pyc
+.DS_Store
+.vscode/
+*.log
+.env
